@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="search">
+        <input type="text" id="cityInput" placeholder="Enter City Name..." />
+        <button id="searchBtn">Search</button>
+      </div>
+      <div class="top">
+        <div class="top-left">
+          <h1 id="cityName">--</h1>
+          <p id="date">--</p>
+          <div class="icon">
+            <img
+              id="weatherIcon"
+              src=""
+              alt="Weather Icon"
+              style="display: none"
+            />
+            <h5 id="condition">--</h5>
+          </div>
+        </div>
+        <div class="top-right">
+          <h1 id="temperature">--</h1>
+          <h4 id="highLow">-- / --</h4>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="top">
+          <div class="text">
+            <h2>Details</h2>
+          </div>
+          <i class="ri-more-fill"></i>
+        </div>
+        <div id="details" class="bottom">
+          
+        </div>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
